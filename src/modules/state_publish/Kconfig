@@ -1,0 +1,3 @@
+config MODULES_STATE_PUBLISH
+    bool "state_publish: print on any state update"
+    default y

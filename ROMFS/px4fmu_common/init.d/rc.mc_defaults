@@ -5,7 +5,7 @@
 # NOTE: Script variables are declared/initialized/unset in the rcS script.
 #
 
-set VEHICLE_TYPE mc
+set VEHICLE_TYPE mc_custom
 
 # MAV_TYPE_QUADROTOR 2
 param set-default MAV_TYPE 2

@@ -1,0 +1,3 @@
+config MODULES_GANYU_CONTROL
+    bool "ganyu_control: Control!Control!Control!"
+    default y

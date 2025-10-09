@@ -22,7 +22,12 @@ then
 	# Start standard multicopter apps.
 	. ${R}etc/init.d/rc.mc_apps
 fi
-
+# fran custom
+if [ $VEHICLE_TYPE = mc_custom ]
+then
+	# Start standard multicopter apps.
+	. ${R}etc/init.d/rc.mc_apps_custom
+fi
 #
 # UGV setup.
 #
