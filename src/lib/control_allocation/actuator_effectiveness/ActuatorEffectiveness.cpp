@@ -58,7 +58,7 @@ int ActuatorEffectiveness::Configuration::addActuator(ActuatorType type, const m
 	effectiveness_matrices[selected_matrix](ActuatorEffectiveness::ControlAxis::THRUST_Z, actuator_idx) = thrust(2);
 	matrix_selection_indexes[totalNumActuators()] = selected_matrix;
 	++num_actuators[(int)type];
-	return num_actuators_matrix[selected_matrix]++;
+	return num_actuators_matrix[selected_matrix]++;//所以这里面是已经添加了的电机数量
 }
 
 void ActuatorEffectiveness::Configuration::actuatorsAdded(ActuatorType type, int count)

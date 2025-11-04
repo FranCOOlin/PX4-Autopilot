@@ -49,7 +49,7 @@ ActuatorEffectivenessRotors::ActuatorEffectivenessRotors(ModuleParams *parent, A
 		bool tilt_support)
 	: ModuleParams(parent), _axis_config(axis_config), _tilt_support(tilt_support)
 {
-	for (int i = 0; i < NUM_ROTORS_MAX; ++i) {
+	for (int i = 0; i < NUM_ROTORS_MAX; ++i) {//从参数中取出位置
 		char buffer[17];
 		snprintf(buffer, sizeof(buffer), "CA_ROTOR%u_PX", i);
 		_param_handles[i].position_x = param_find(buffer);

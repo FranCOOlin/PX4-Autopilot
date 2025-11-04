@@ -468,6 +468,7 @@ bool MixingOutput::update()
 	_was_all_disabled = all_disabled;
 
 	return true;
+
 }
 
 void

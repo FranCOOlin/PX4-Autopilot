@@ -41,6 +41,7 @@
 
 #include "ControlAllocationPseudoInverse.hpp"
 
+// fran: 设置EM给类型的_effectiveness变量
 void
 ControlAllocationPseudoInverse::setEffectivenessMatrix(
 	const matrix::Matrix<float, ControlAllocation::NUM_AXES, ControlAllocation::NUM_ACTUATORS> &effectiveness,
