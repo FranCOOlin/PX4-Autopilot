@@ -216,13 +216,16 @@ void GanyuControl::run()
 		// ========== 发布 vehicle_rates_setpoint ==========
 		vehicle_rates_setpoint_s rates{};
 		rates.timestamp = hrt_absolute_time();
-		rates.roll  = 0; //TODO
-		rates.pitch = 0;
-		rates.yaw   = 0;
+		// rates.roll  = 0; //TODO
+		// rates.pitch = 0;
+		// rates.yaw   = 0;
+		rates.roll  = o(0);
+		rates.pitch = o(1);
+		rates.yaw   = o(2);
 		rates.thrust_body[0] = 0.0f;
 		rates.thrust_body[1] = 0.0f;
 		// rates.thrust_body[2] = -T/6.5;
-		float thrust_ratio = T / 6.5f;
+		float thrust_ratio = T / 6.5f; // FRAN
 		if (!std::isfinite(thrust_ratio)) {
 		thrust_ratio = 0.0f;
 		}
